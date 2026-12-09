@@ -1,0 +1,33 @@
+# HTTP response fingerprints of UNCLAIMED resources on takeover-prone platforms.
+# Format (TAB separated): <CNAME-chain suffix>	<extended regex matched against the first 64 KB of the body>	<service>
+# A match is a takeover CANDIDATE — confirm manually (never attempt to claim the resource).
+# Sources: public "can-i-take-over-xyz" research; keep entries conservative to avoid false positives.
+azurewebsites.net	404 Web Site not found	Azure App Service
+cloudapp.net	404 Web Site not found	Azure Cloud Service
+s3.amazonaws.com	NoSuchBucket|The specified bucket does not exist	AWS S3
+s3-website.amazonaws.com	NoSuchBucket|The specified bucket does not exist	AWS S3 website
+amazonaws.com	NoSuchBucket|The specified bucket does not exist	AWS S3 (regional)
+github.io	There isn't a GitHub Pages site here	GitHub Pages
+herokuapp.com	no-such-app\.html|No such app	Heroku
+herokudns.com	no-such-app\.html|No such app	Heroku
+bitbucket.io	Repository not found	Bitbucket
+ghost.io	The thing you were looking for is no longer here|Domain error	Ghost
+myshopify.com	Sorry, this shop is currently unavailable	Shopify
+pantheonsite.io	The gods are wise, but do not know of the site which you seek	Pantheon
+readme.io	Project doesnt exist\.\.\. yet!	Readme.io
+surge.sh	project not found	Surge.sh
+tumblr.com	Whatever you were looking for doesn't currently exist at this address	Tumblr
+wordpress.com	Do you want to register	WordPress.com
+helpjuice.com	We could not find what you're looking for	Helpjuice
+helpscoutdocs.com	No settings were found for this company	Help Scout Docs
+uservoice.com	This UserVoice subdomain is currently available	UserVoice
+launchrock.com	It looks like you may have taken a wrong turn somewhere	LaunchRock
+zendesk.com	Help Center Closed	Zendesk
+freshdesk.com	There is no helpdesk here|May be this is still fresh	Freshdesk
+teamwork.com	Oops - We didn't find your site	Teamwork
+smartling.com	Domain is not configured	Smartling
+strikinglydns.com	But if you're looking to build your own website	Strikingly
+kinsta.cloud	No Site For Domain	Kinsta
+ngrok.io	Tunnel .* not found	ngrok
+webflow.io	The page you are looking for doesn't exist or has been moved	Webflow (edge case)
+unbouncepages.com	The requested URL was not found on this server	Unbounce (edge case)
